@@ -1,11 +1,10 @@
-
 # Historical Virus Collection
 
-This repo contains samples, executables and source codes that belong to viruses that are historical and rare to find (maybe)
+This repository archives historical malware samples, executables, and source code for research and preservation purposes (authenticity and completeness are not guaranteed).
 
-Samples have the virus and first 3 letters&numbers from sha256 in theyre name e.g MyDoom (1c5).exe
+Most executable samples include the first 3 hex characters of their SHA-256 hash in the filename (for example, `MyDoom (1c5).exe`). Build-tool artifacts inside source trees (such as `stub.exe`) keep their original names so build scripts remain intact.
 
-WannaCry's Original Payload SHA256 is ed01ebfbc9eb5bbea545af4d01bf5f1071661840480439c6e5babe8e080e41aa so use (ed0) files
+## Reference Hashes
 
-WannaCry's Original Dropper SHA256 is 24d004a104d4d54034dbcffc2a4b19a11f39008a575aa614ea04703480b1022c so use (24d) file 
-WannaCry's Original Dropper Includes the iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea[.]com kill-switch domain
+- **WannaCry Payload SHA-256:** `ed01ebfbc9eb5bbea545af4d01bf5f1071661840480439c6e5babe8e080e41aa` — see `WannaCry/WannaCry Samples/` (`ed0` variants)
+- **WannaCry Dropper SHA-256:** `24d004a104d4d54034dbffc2a4b19a11f39008a575aa614ea04703480b1022c` — see `WannaCry/WannaCry Samples/` (`24d` variant); includes the `iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea[.]com` kill-switch domain
